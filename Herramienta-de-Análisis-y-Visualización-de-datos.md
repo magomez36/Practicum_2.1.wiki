@@ -37,7 +37,7 @@
 | 6 | **Redash** | [redash/redash](https://hub.docker.com/r/redash/redash) | 🟡 **Comunitario** — proyecto ya no mantenido activamente |
 | 7 | **Looker Studio (Google Data Studio)** | *(no disponible)* | 🔴 **Sin soporte en Docker Hub** — servicio 100% en la nube |
 | 8 | **Datawrapper** | *(no disponible)* | 🔴 **Sin soporte en Docker Hub** — servicio SaaS propietario |
-| 9 | **Helical Insight** | [helicalinsight/helicalinsight](https://hub.docker.com/r/helicalinsight/helicalinsight) | 🟡 **Comunitario** — imagen antigua, soporte limitado |
+| 9 | **Helical Insight** | *(no disponible)* | 🔴 **Comunitario** — imagen no disponible públicamente, requiere descarga especial |
 | 10 | **Seal Report** | *(no disponible)* | 🔴 **Sin soporte oficial** — solo instalación local en Windows/Linux |
 | 11 | **Apache Zeppelin** | [apache/zeppelin](https://hub.docker.com/r/apache/zeppelin) | 🟢 **Oficial** — mantenido por Apache Software Foundation |
 | 12 | **RStudio** | [rocker/rstudio](https://hub.docker.com/r/rocker/rstudio) | 🟢 **Oficial** — mantenido por el proyecto Rocker (con soporte de RStudio PBC) |

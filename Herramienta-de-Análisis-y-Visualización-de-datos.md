@@ -33,7 +33,7 @@
 | 2 | **Metabase** | [metabase/metabase](https://hub.docker.com/r/metabase/metabase) | 🟢 **Oficial** — actualizado con versiones recientes y estables |
 | 3 | **KNIME Analytics Platform** | *(no imagen oficial)* | 🔴 **Sin soporte oficial** — algunos contenedores comunitarios (`knime/knime-desktop`) |
 | 4 | **Grafana** | [grafana/grafana](https://hub.docker.com/r/grafana/grafana) | 🟢 **Oficial** — mantenido por Grafana Labs, con nuevas versiones y estables |
-| 5 | **Kibana** | [docker.elastic.co/kibana/kibana](https://www.docker.elastic.co/r/kibana/kibana) | 🟢 **Oficial** — parte del stack Elastic, necesario tener Elasticsearch |
+| 5 | **Kibana** | [docker.elastic.co/kibana/kibana](https://hub.docker.com/_/kibana) | 🟢 **Oficial** — parte del stack Elastic, necesario tener Elasticsearch |
 | 6 | **Redash** | [redash/redash](https://hub.docker.com/r/redash/redash) | 🟡 **Comunitario** — proyecto ya no mantenido activamente |
 | 7 | **Looker Studio (Google Data Studio)** | *(no disponible)* | 🔴 **Sin soporte en Docker Hub** — servicio 100% en la nube |
 | 8 | **Datawrapper** | *(no disponible)* | 🔴 **Sin soporte en Docker Hub** — servicio SaaS propietario |

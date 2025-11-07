@@ -1,6 +1,7 @@
 ## 1. Apache Superset  
 Apache Superset es una potente plataforma de código abierto para la exploración y visualización de datos. Desarrollada por la Apache Software Foundation, permite crear paneles interactivos, consultar bases de datos SQL y generar visualizaciones dinámicas sin necesidad de escribir mucho código. Está diseñada para ser altamente escalable y puede integrarse con una gran variedad de motores de bases de datos (como PostgreSQL, MySQL, Presto, BigQuery, entre otros).  
 
+![alt](https://github.com/magomez36/Practicum_2.1/blob/main/Resources/superset-GUI.png?raw=true)
 
 ## 2. Metabase  
 Metabase es una herramienta de análisis y visualización de datos de código abierto que permite a usuarios técnicos y no técnicos explorar, consultar y visualizar información desde diferentes fuentes de datos. Su objetivo es simplificar el acceso a los datos dentro de una organización sin necesidad de escribir código SQL complejo.
@@ -15,6 +16,8 @@ Se utiliza ampliamente en entornos de DevOps, ingeniería de software, y anális
 ## 5. Kibana 
 Kibana es la interfaz de visualización y análisis de datos del **Elastic Stack** (anteriormente ELK: Elasticsearch, Logstash y Kibana). Se utiliza principalmente para explorar grandes volúmenes de datos en tiempo real, como logs de aplicaciones, métricas del sistema o datos de seguridad.  
 Proporciona dashboards interactivos, búsquedas potentes mediante el lenguaje KQL (Kibana Query Language), y una amplia variedad de visualizaciones (gráficos de líneas, mapas, métricas, etc.). Además, se integra con Elasticsearch para indexar y consultar datos de manera eficiente, convirtiéndolo en una herramienta fundamental para observabilidad y análisis de eventos.
+
+![alt](https://github.com/magomez36/Practicum_2.1/blob/main/Resources/kibana-GUI.png?raw=true)
  
 ## 6. Redash  
 Redash es una herramienta de visualización y análisis de datos open source que permite conectarse a múltiples fuentes de datos, ejecutar consultas y crear dashboards interactivos.
@@ -24,6 +27,7 @@ Su objetivo principal es facilitar el acceso a los datos dentro de una organizac
 Looker Studio (anteriormente Google Data Studio) es una herramienta gratuita de visualización de datos en la nube desarrollada por Google. Permite conectar fácilmente fuentes como BigQuery, Google Sheets, Analytics, y bases de datos externas para crear dashboards interactivos y reportes en tiempo real.  
 Al ser una solución SaaS basada en el navegador, no requiere instalación ni configuración de servidores. Su interfaz intuitiva de arrastrar y soltar permite crear gráficos, filtros y segmentaciones sin necesidad de código. Es ideal para equipos que trabajan con Google Cloud y necesitan colaboración en línea.
 
+![alt](https://github.com/magomez36/Practicum_2.1/blob/main/Resources/lookerStudio-GUI.png?raw=true)
 
 ## 8. Datawrapper  
 Datawrapper es una herramienta en línea de visualización de datos que permite crear gráficos, mapas y tablas interactivas de forma rápida y sin necesidad de conocimientos de programación.
@@ -33,7 +37,6 @@ Es ampliamente utilizada por periodistas, investigadores y analistas para comuni
 Helical Insight es una plataforma de Business Intelligence de código abierto que permite a las organizaciones diseñar reportes y dashboards personalizados mediante una interfaz web. Ofrece conectividad con múltiples fuentes de datos, gestión de usuarios, autenticación, reportes automatizados y API para integración con aplicaciones de terceros.  
 Una de sus ventajas clave es la flexibilidad en la personalización de consultas y visualizaciones usando HTML, CSS y JavaScript. Aunque en sus versiones recientes se anunció soporte para Docker, no cuenta con una imagen pública en Docker Hub. Requiere instalación manual en Java y servidor web.
   
-
 ## 10. Seal Report  
 Seal Report es una herramienta de Business Intelligence (BI) de código abierto diseñada para la generación automática de reportes y dashboards a partir de bases de datos.
 Se caracteriza por su facilidad de instalación y configuración, permitiendo crear informes detallados sin requerir programación avanzada.
@@ -43,6 +46,7 @@ Está especialmente orientada a entornos Windows y destaca por su capacidad de a
 Apache Zeppelin es un notebook web interactivo de código abierto para análisis de datos, visualización y colaboración. Permite ejecutar código en diferentes motores de procesamiento (Spark, Flink, Python, SQL, R, etc.) y mostrar los resultados en gráficos interactivos.  
 Su arquitectura modular se basa en "interpreters", lo que facilita conectarlo a diversas fuentes de datos y lenguajes sin instalar múltiples entornos. Es ideal para equipos de data science y big data que requieren una alternativa libre a Jupyter con mayor integración a Spark.
 
+![alt](https://github.com/magomez36/Practicum_2.1/blob/main/Resources/zeppelin-GUI.png?raw=true)
 
 ## 12. RStudio
 RStudio es un entorno de desarrollo integrado (IDE) para el lenguaje de programación R, ampliamente utilizado en análisis estadístico, ciencia de datos y visualización de información.

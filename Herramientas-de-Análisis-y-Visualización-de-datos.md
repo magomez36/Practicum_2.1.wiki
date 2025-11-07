@@ -1,6 +1,7 @@
 ## 1. Apache Superset  
 Apache Superset es una potente plataforma de código abierto para la exploración y visualización de datos. Desarrollada por la Apache Software Foundation, permite crear paneles interactivos, consultar bases de datos SQL y generar visualizaciones dinámicas sin necesidad de escribir mucho código. Está diseñada para ser altamente escalable y puede integrarse con una gran variedad de motores de bases de datos (como PostgreSQL, MySQL, Presto, BigQuery, entre otros).  
 
+
 ## 2. Metabase  
 Metabase es una herramienta de análisis y visualización de datos de código abierto que permite a usuarios técnicos y no técnicos explorar, consultar y visualizar información desde diferentes fuentes de datos. Su objetivo es simplificar el acceso a los datos dentro de una organización sin necesidad de escribir código SQL complejo.
 
